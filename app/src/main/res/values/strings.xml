@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloqueador de Reels</string>
+    <string name="descricao_servico">Volta para a tela anterior quando o feed de Reels (Instagram) ou o Shorts (YouTube) é aberto. Se você quiser, também mantém o feed do Instagram na primeira publicação. Só funciona nesses dois aplicativos, não usa internet e não guarda nada do que aparece na tela.</string>
+    <string name="servico_ligado">Serviço ligado</string>
+    <string name="servico_desligado">Serviço desligado: nada está sendo bloqueado</string>
+    <string name="abrir_configuracoes">Abrir configurações de acessibilidade</string>
+    <string name="bloquear_shorts">Bloquear Shorts no YouTube</string>
+    <string name="bloquear_reels">Bloquear Reels no Instagram</string>
+    <string name="travar_feed">Travar o feed normal do Instagram na primeira publicação</string>
+    <string name="ainda_nao_disponivel">%s (ainda não disponível)</string>
+</resources>
